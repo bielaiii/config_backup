@@ -1,0 +1,25 @@
+
+
+Diagnostics:            
+  ClangTidy:
+    Add:
+      - performance*
+      - modernize*
+      - readability*
+    Remove:
+      - modernize-use-trailing-return-type
+      - performance-enum-size
+      - cppcoreguidelines-*
+      - modernize-avoid-c-arrays
+      - modernize-use-using
+      - modernize-use-equals-delete
+
+InlayHints:              
+  Enabled: true          
+  ParameterNames: true   
+  DeducedTypes: true     
+  Designators: true      
+
+Completion:             
+  AllScopes: true       
+
